@@ -1,14 +1,18 @@
-# Hi, I'm Jacob 👋
+# Hi, I'm Jacob
 
-Software engineering student focused on building scalable systems and practical software.
+Software engineering student focused on building software products and solutions. 
 
-## 🔧 Tech Stack
+## Tech Stack
 - Java
 - SQL
 - REST APIs
 - Git
 - Data Structures & Algorithms
 
-## 📫 Contact
+## Projects
+- OneJoy (Full-stack web application)
+- Fine-tuned SAM3 AI model for pancreatic cancer. 
+
+## Contact
 - LinkedIn: linkedin.com/in/jacob-liu-1a40a9269/
 - Email: Jacobliu2017@outlook.com
